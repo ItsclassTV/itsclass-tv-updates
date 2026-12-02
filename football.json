@@ -1,10 +1,73 @@
 {
   "fixtures": [
     {
-      "home": "Coventry City FC",
-      "away": "Ipswich Town FC",
+      "home": "Real Sociedad de Fútbol",
+      "away": "Real Madrid CF",
+      "competition": "Primera Division",
+      "kickoffUtc": "2026-12-02T18:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Crystal Palace FC",
       "competition": "Premier League",
-      "kickoffUtc": "2026-12-01T20:00:00Z",
+      "kickoffUtc": "2026-12-02T19:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Nottingham Forest FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-02T19:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Sunderland AFC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-02T19:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Leeds United FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-02T19:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Brighton & Hove Albion FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-02T20:15:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Everton FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-02T20:15:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Arsenal FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-02T20:15:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Manchester United FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-02T20:15:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "FC Barcelona",
+      "away": "Club Atlético de Madrid",
+      "competition": "Primera Division",
+      "kickoffUtc": "2026-12-02T20:30:00Z",
       "ukChannels": []
     }
   ]
