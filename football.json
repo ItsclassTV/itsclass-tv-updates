@@ -1,80 +1,52 @@
 {
   "fixtures": [
     {
-      "home": "CA Paranaense",
-      "away": "São Paulo FC",
-      "competition": "Campeonato Brasileiro Série A",
-      "kickoffUtc": "2026-12-03T00:30:00Z",
+      "home": "Telstar 1963",
+      "away": "FC Groningen",
+      "competition": "Eredivisie",
+      "kickoffUtc": "2026-12-04T19:00:00Z",
       "ukChannels": []
     },
     {
-      "home": "CR Flamengo",
-      "away": "Chapecoense AF",
-      "competition": "Campeonato Brasileiro Série A",
-      "kickoffUtc": "2026-12-03T00:30:00Z",
+      "home": "FC Bayern München",
+      "away": "SC Paderborn 07",
+      "competition": "Bundesliga",
+      "kickoffUtc": "2026-12-04T19:30:00Z",
       "ukChannels": []
     },
     {
-      "home": "CR Vasco da Gama",
-      "away": "EC Vitória",
-      "competition": "Campeonato Brasileiro Série A",
-      "kickoffUtc": "2026-12-03T00:30:00Z",
+      "home": "Toulouse FC",
+      "away": "Paris Saint-Germain FC",
+      "competition": "Ligue 1",
+      "kickoffUtc": "2026-12-04T19:45:00Z",
       "ukChannels": []
     },
     {
-      "home": "Clube do Remo",
-      "away": "SC Corinthians Paulista",
-      "competition": "Campeonato Brasileiro Série A",
-      "kickoffUtc": "2026-12-03T00:30:00Z",
+      "home": "Bologna FC 1909",
+      "away": "AS Roma",
+      "competition": "Serie A",
+      "kickoffUtc": "2026-12-04T19:45:00Z",
       "ukChannels": []
     },
     {
-      "home": "Cruzeiro EC",
-      "away": "SC Internacional",
-      "competition": "Campeonato Brasileiro Série A",
-      "kickoffUtc": "2026-12-03T00:30:00Z",
+      "home": "Sheffield United FC",
+      "away": "West Ham United FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-04T20:00:00Z",
       "ukChannels": []
     },
     {
-      "home": "EC Bahia",
-      "away": "CA Mineiro",
-      "competition": "Campeonato Brasileiro Série A",
-      "kickoffUtc": "2026-12-03T00:30:00Z",
+      "home": "Deportivo Alavés",
+      "away": "RCD Espanyol de Barcelona",
+      "competition": "Primera Division",
+      "kickoffUtc": "2026-12-04T20:00:00Z",
       "ukChannels": []
     },
     {
-      "home": "Grêmio FBPA",
-      "away": "Mirassol FC",
-      "competition": "Campeonato Brasileiro Série A",
-      "kickoffUtc": "2026-12-03T00:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "RB Bragantino",
-      "away": "Fluminense FC",
-      "competition": "Campeonato Brasileiro Série A",
-      "kickoffUtc": "2026-12-03T00:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "SE Palmeiras",
-      "away": "Coritiba FBC",
-      "competition": "Campeonato Brasileiro Série A",
-      "kickoffUtc": "2026-12-03T00:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Santos FC",
-      "away": "Botafogo FR",
-      "competition": "Campeonato Brasileiro Série A",
-      "kickoffUtc": "2026-12-03T00:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Tottenham Hotspur FC",
-      "away": "Fulham FC",
-      "competition": "Premier League",
-      "kickoffUtc": "2026-12-03T20:00:00Z",
+      "home": "Sporting Clube de Portugal",
+      "away": "CS Marítimo",
+      "competition": "Primeira Liga",
+      "kickoffUtc": "2026-12-04T20:15:00Z",
       "ukChannels": []
     }
   ]
