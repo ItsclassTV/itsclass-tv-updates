@@ -148,13 +148,6 @@
       "ukChannels": []
     },
     {
-      "home": "Manchester United FC",
-      "away": "Coventry City FC",
-      "competition": "Premier League",
-      "kickoffUtc": "2026-12-05T15:00:00Z",
-      "ukChannels": []
-    },
-    {
       "home": "Rayo Vallecano de Madrid",
       "away": "Levante UD",
       "competition": "Primera Division",
@@ -180,6 +173,13 @@
       "away": "AJ Auxerre",
       "competition": "Ligue 1",
       "kickoffUtc": "2026-12-05T16:15:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Coventry City FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-05T16:35:00Z",
       "ukChannels": []
     },
     {
