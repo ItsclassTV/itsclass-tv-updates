@@ -1,6 +1,13 @@
 {
   "fixtures": [
     {
+      "home": "ADO Den Haag",
+      "away": "SBV Excelsior",
+      "competition": "Eredivisie",
+      "kickoffUtc": "2026-12-06T00:00:00Z",
+      "ukChannels": []
+    },
+    {
       "home": "SC Heerenveen",
       "away": "SC Cambuur-Leeuwarden",
       "competition": "Eredivisie",
@@ -96,13 +103,6 @@
       "away": "Casa Pia AC",
       "competition": "Primeira Liga",
       "kickoffUtc": "2026-12-06T15:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "ADO Den Haag",
-      "away": "SBV Excelsior",
-      "competition": "Eredivisie",
-      "kickoffUtc": "2026-12-06T15:45:00Z",
       "ukChannels": []
     },
     {
