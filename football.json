@@ -1,31 +1,122 @@
 {
   "fixtures": [
     {
-      "home": "Venezia FC",
-      "away": "US Sassuolo Calcio",
-      "competition": "Serie A",
-      "kickoffUtc": "2026-12-07T17:30:00Z",
+      "home": "Viking FK",
+      "away": "Feyenoord Rotterdam",
+      "competition": "UEFA Champions League",
+      "kickoffUtc": "2026-12-08T17:45:00Z",
       "ukChannels": []
     },
     {
-      "home": "ACF Fiorentina",
-      "away": "Cagliari Calcio",
-      "competition": "Serie A",
-      "kickoffUtc": "2026-12-07T19:45:00Z",
+      "home": "Villarreal CF",
+      "away": "Sabah FK",
+      "competition": "UEFA Champions League",
+      "kickoffUtc": "2026-12-08T17:45:00Z",
       "ukChannels": []
     },
     {
-      "home": "Sevilla FC",
-      "away": "Málaga CF",
-      "competition": "Primera Division",
-      "kickoffUtc": "2026-12-07T20:00:00Z",
+      "home": "Blackburn Rovers FC",
+      "away": "Norwich City FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-08T19:45:00Z",
       "ukChannels": []
     },
     {
-      "home": "FC Alverca",
-      "away": "Moreirense FC",
-      "competition": "Primeira Liga",
-      "kickoffUtc": "2026-12-07T20:15:00Z",
+      "home": "Millwall FC",
+      "away": "Sheffield United FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-08T19:45:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Queens Park Rangers FC",
+      "away": "Wolverhampton Wanderers FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-08T19:45:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Swansea City AFC",
+      "away": "Bolton Wanderers FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-08T19:45:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "West Bromwich Albion FC",
+      "away": "Cardiff City FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-08T19:45:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Wrexham AFC",
+      "away": "Charlton Athletic FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-08T19:45:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Birmingham City FC",
+      "away": "Watford FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "West Ham United FC",
+      "away": "Middlesbrough FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "AS Roma",
+      "away": "Sporting Clube de Portugal",
+      "competition": "UEFA Champions League",
+      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Paris Saint-Germain FC",
+      "competition": "UEFA Champions League",
+      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "FC Barcelona",
+      "away": "Manchester City FC",
+      "competition": "UEFA Champions League",
+      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "FC Bayern München",
+      "away": "SK Slavia Praha",
+      "competition": "UEFA Champions League",
+      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "RB Leipzig",
+      "competition": "UEFA Champions League",
+      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "PAE AEK",
+      "away": "Galatasaray SK",
+      "competition": "UEFA Champions League",
+      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "SSC Napoli",
+      "away": "Club Brugge KV",
+      "competition": "UEFA Champions League",
+      "kickoffUtc": "2026-12-08T20:00:00Z",
       "ukChannels": []
     }
   ]
