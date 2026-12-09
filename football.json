@@ -1,122 +1,101 @@
 {
   "fixtures": [
     {
-      "home": "Viking FK",
-      "away": "Feyenoord Rotterdam",
+      "home": "Real Betis Balompié",
+      "away": "Como 1907",
       "competition": "UEFA Champions League",
-      "kickoffUtc": "2026-12-08T17:45:00Z",
+      "kickoffUtc": "2026-12-09T17:45:00Z",
       "ukChannels": []
     },
     {
-      "home": "Villarreal CF",
-      "away": "Sabah FK",
+      "home": "ŠK Slovan Bratislava",
+      "away": "FK Shakhtar Donetsk",
       "competition": "UEFA Champions League",
-      "kickoffUtc": "2026-12-08T17:45:00Z",
+      "kickoffUtc": "2026-12-09T17:45:00Z",
       "ukChannels": []
     },
     {
-      "home": "Blackburn Rovers FC",
-      "away": "Norwich City FC",
+      "home": "Rayo Vallecano de Madrid",
+      "away": "Athletic Club",
+      "competition": "Primera Division",
+      "kickoffUtc": "2026-12-09T19:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Derby County FC",
+      "away": "Bristol City FC",
       "competition": "Championship",
-      "kickoffUtc": "2026-12-08T19:45:00Z",
+      "kickoffUtc": "2026-12-09T19:45:00Z",
       "ukChannels": []
     },
     {
-      "home": "Millwall FC",
-      "away": "Sheffield United FC",
+      "home": "Lincoln City FC",
+      "away": "Stoke City FC",
       "competition": "Championship",
-      "kickoffUtc": "2026-12-08T19:45:00Z",
+      "kickoffUtc": "2026-12-09T19:45:00Z",
       "ukChannels": []
     },
     {
-      "home": "Queens Park Rangers FC",
-      "away": "Wolverhampton Wanderers FC",
+      "home": "Preston North End FC",
+      "away": "Portsmouth FC",
       "competition": "Championship",
-      "kickoffUtc": "2026-12-08T19:45:00Z",
+      "kickoffUtc": "2026-12-09T19:45:00Z",
       "ukChannels": []
     },
     {
-      "home": "Swansea City AFC",
-      "away": "Bolton Wanderers FC",
+      "home": "Southampton FC",
+      "away": "Burnley FC",
       "competition": "Championship",
-      "kickoffUtc": "2026-12-08T19:45:00Z",
+      "kickoffUtc": "2026-12-09T20:00:00Z",
       "ukChannels": []
     },
     {
-      "home": "West Bromwich Albion FC",
-      "away": "Cardiff City FC",
-      "competition": "Championship",
-      "kickoffUtc": "2026-12-08T19:45:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Wrexham AFC",
-      "away": "Charlton Athletic FC",
-      "competition": "Championship",
-      "kickoffUtc": "2026-12-08T19:45:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Birmingham City FC",
-      "away": "Watford FC",
-      "competition": "Championship",
-      "kickoffUtc": "2026-12-08T20:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "West Ham United FC",
-      "away": "Middlesbrough FC",
-      "competition": "Championship",
-      "kickoffUtc": "2026-12-08T20:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "AS Roma",
-      "away": "Sporting Clube de Portugal",
+      "home": "Arsenal FC",
+      "away": "Real Madrid CF",
       "competition": "UEFA Champions League",
-      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "kickoffUtc": "2026-12-09T20:00:00Z",
       "ukChannels": []
     },
     {
-      "home": "Aston Villa FC",
-      "away": "Paris Saint-Germain FC",
+      "home": "Borussia Dortmund",
+      "away": "FC Internazionale Milano",
       "competition": "UEFA Champions League",
-      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "kickoffUtc": "2026-12-09T20:00:00Z",
       "ukChannels": []
     },
     {
-      "home": "FC Barcelona",
-      "away": "Manchester City FC",
+      "home": "LASK Linz",
+      "away": "Fenerbahçe SK",
       "competition": "UEFA Champions League",
-      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "kickoffUtc": "2026-12-09T20:00:00Z",
       "ukChannels": []
     },
     {
-      "home": "FC Bayern München",
-      "away": "SK Slavia Praha",
+      "home": "Liverpool FC",
+      "away": "FC Porto",
       "competition": "UEFA Champions League",
-      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "kickoffUtc": "2026-12-09T20:00:00Z",
       "ukChannels": []
     },
     {
-      "home": "Manchester United FC",
-      "away": "RB Leipzig",
+      "home": "PSV",
+      "away": "Club Atlético de Madrid",
       "competition": "UEFA Champions League",
-      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "kickoffUtc": "2026-12-09T20:00:00Z",
       "ukChannels": []
     },
     {
-      "home": "PAE AEK",
-      "away": "Galatasaray SK",
+      "home": "Racing Club de Lens",
+      "away": "FK Bodø/Glimt",
       "competition": "UEFA Champions League",
-      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "kickoffUtc": "2026-12-09T20:00:00Z",
       "ukChannels": []
     },
     {
-      "home": "SSC Napoli",
-      "away": "Club Brugge KV",
+      "home": "VfB Stuttgart",
+      "away": "Lille OSC",
       "competition": "UEFA Champions League",
-      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "kickoffUtc": "2026-12-09T20:00:00Z",
       "ukChannels": []
     }
   ]
