@@ -1,3 +1,39 @@
 {
-  "fixtures": []
+  "fixtures": [
+    {
+      "home": "Frosinone Calcio",
+      "away": "SS Lazio",
+      "competition": "Serie A",
+      "kickoffUtc": "2026-12-18T17:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Telstar 1963",
+      "away": "Willem II Tilburg",
+      "competition": "Eredivisie",
+      "kickoffUtc": "2026-12-18T19:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "FC Bayern München",
+      "away": "SV Werder Bremen",
+      "competition": "Bundesliga",
+      "kickoffUtc": "2026-12-18T19:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "US Lecce",
+      "away": "FC Internazionale Milano",
+      "competition": "Serie A",
+      "kickoffUtc": "2026-12-18T19:45:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "West Bromwich Albion FC",
+      "away": "Sheffield United FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-18T20:00:00Z",
+      "ukChannels": []
+    }
+  ]
 }
