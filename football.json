@@ -1,234 +1,178 @@
 {
   "fixtures": [
     {
-      "home": "Birmingham City FC",
-      "away": "West Ham United FC",
-      "competition": "Championship",
-      "kickoffUtc": "2026-12-19T12:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Bristol City FC",
-      "away": "Cardiff City FC",
-      "competition": "Championship",
-      "kickoffUtc": "2026-12-19T12:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Millwall FC",
-      "away": "Charlton Athletic FC",
-      "competition": "Championship",
-      "kickoffUtc": "2026-12-19T12:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Swansea City AFC",
-      "away": "Preston North End FC",
-      "competition": "Championship",
-      "kickoffUtc": "2026-12-19T12:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Watford FC",
-      "away": "Bolton Wanderers FC",
-      "competition": "Championship",
-      "kickoffUtc": "2026-12-19T12:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Brentford FC",
-      "away": "Newcastle United FC",
-      "competition": "Premier League",
-      "kickoffUtc": "2026-12-19T12:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Sevilla FC",
-      "away": "Real Racing Club de Santander",
-      "competition": "Primera Division",
-      "kickoffUtc": "2026-12-19T13:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "US Sassuolo Calcio",
-      "away": "Parma Calcio 1913",
-      "competition": "Serie A",
-      "kickoffUtc": "2026-12-19T14:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "1. FSV Mainz 05",
-      "away": "1. FC Köln",
-      "competition": "Bundesliga",
-      "kickoffUtc": "2026-12-19T14:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Bayer 04 Leverkusen",
-      "away": "Eintracht Frankfurt",
-      "competition": "Bundesliga",
-      "kickoffUtc": "2026-12-19T14:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "FC Augsburg",
-      "away": "SC Paderborn 07",
-      "competition": "Bundesliga",
-      "kickoffUtc": "2026-12-19T14:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "SV 07 Elversberg",
-      "away": "Hamburger SV",
-      "competition": "Bundesliga",
-      "kickoffUtc": "2026-12-19T14:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Burnley FC",
-      "away": "Stoke City FC",
-      "competition": "Championship",
-      "kickoffUtc": "2026-12-19T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Derby County FC",
-      "away": "Lincoln City FC",
-      "competition": "Championship",
-      "kickoffUtc": "2026-12-19T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Middlesbrough FC",
-      "away": "Portsmouth FC",
-      "competition": "Championship",
-      "kickoffUtc": "2026-12-19T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Norwich City FC",
-      "away": "Wolverhampton Wanderers FC",
-      "competition": "Championship",
-      "kickoffUtc": "2026-12-19T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Southampton FC",
-      "away": "Blackburn Rovers FC",
-      "competition": "Championship",
-      "kickoffUtc": "2026-12-19T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Wrexham AFC",
-      "away": "Queens Park Rangers FC",
-      "competition": "Championship",
-      "kickoffUtc": "2026-12-19T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "AFC Bournemouth",
-      "away": "Coventry City FC",
-      "competition": "Premier League",
-      "kickoffUtc": "2026-12-19T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Leeds United FC",
-      "away": "Fulham FC",
-      "competition": "Premier League",
-      "kickoffUtc": "2026-12-19T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Manchester City FC",
-      "away": "Hull City AFC",
-      "competition": "Premier League",
-      "kickoffUtc": "2026-12-19T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Valencia CF",
-      "away": "RCD Espanyol de Barcelona",
-      "competition": "Primera Division",
-      "kickoffUtc": "2026-12-19T15:15:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "SBV Excelsior",
-      "away": "AZ",
+      "home": "NEC",
+      "away": "ADO Den Haag",
       "competition": "Eredivisie",
-      "kickoffUtc": "2026-12-19T15:30:00Z",
+      "kickoffUtc": "2026-12-20T11:15:00Z",
       "ukChannels": []
     },
     {
-      "home": "AC Milan",
-      "away": "Como 1907",
+      "home": "ACF Fiorentina",
+      "away": "Bologna FC 1909",
       "competition": "Serie A",
-      "kickoffUtc": "2026-12-19T17:00:00Z",
+      "kickoffUtc": "2026-12-20T11:30:00Z",
       "ukChannels": []
     },
     {
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund",
-      "competition": "Bundesliga",
-      "kickoffUtc": "2026-12-19T17:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Liverpool FC",
-      "away": "Tottenham Hotspur FC",
-      "competition": "Premier League",
-      "kickoffUtc": "2026-12-19T17:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "CA Osasuna",
-      "away": "Villarreal CF",
+      "home": "Rayo Vallecano de Madrid",
+      "away": "Málaga CF",
       "competition": "Primera Division",
-      "kickoffUtc": "2026-12-19T17:30:00Z",
+      "kickoffUtc": "2026-12-20T13:00:00Z",
       "ukChannels": []
     },
     {
-      "home": "Fortuna Sittard",
-      "away": "Sparta Rotterdam",
+      "home": "Feyenoord Rotterdam",
+      "away": "FC Twente '65",
       "competition": "Eredivisie",
-      "kickoffUtc": "2026-12-19T17:45:00Z",
+      "kickoffUtc": "2026-12-20T13:30:00Z",
       "ukChannels": []
     },
     {
-      "home": "FC Alverca",
-      "away": "Gil Vicente FC",
+      "home": "SC Cambuur-Leeuwarden",
+      "away": "FC Groningen",
+      "competition": "Eredivisie",
+      "kickoffUtc": "2026-12-20T13:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Ipswich Town FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Everton FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Crystal Palace FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Torino FC",
+      "away": "Cagliari Calcio",
+      "competition": "Serie A",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Venezia FC",
+      "away": "AC Monza",
+      "competition": "Serie A",
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "SC Freiburg",
+      "away": "VfB Stuttgart",
+      "competition": "Bundesliga",
+      "kickoffUtc": "2026-12-20T14:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "RC Celta de Vigo",
+      "away": "Club Atlético de Madrid",
+      "competition": "Primera Division",
+      "kickoffUtc": "2026-12-20T15:15:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "CD Nacional",
+      "away": "Moreirense FC",
       "competition": "Primeira Liga",
-      "kickoffUtc": "2026-12-19T18:00:00Z",
+      "kickoffUtc": "2026-12-20T15:30:00Z",
       "ukChannels": []
     },
     {
-      "home": "AS Roma",
-      "away": "Juventus FC",
-      "competition": "Serie A",
-      "kickoffUtc": "2026-12-19T19:45:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "FC Utrecht",
-      "away": "SC Heerenveen",
+      "home": "Go Ahead Eagles",
+      "away": "AFC Ajax",
       "competition": "Eredivisie",
-      "kickoffUtc": "2026-12-19T20:00:00Z",
+      "kickoffUtc": "2026-12-20T15:45:00Z",
       "ukChannels": []
     },
     {
-      "home": "FC Barcelona",
-      "away": "Real Sociedad de Fútbol",
+      "home": "1. FC Union Berlin",
+      "away": "TSG 1899 Hoffenheim",
+      "competition": "Bundesliga",
+      "kickoffUtc": "2026-12-20T16:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Manchester United FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-20T16:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Genoa CFC",
+      "away": "Udinese Calcio",
+      "competition": "Serie A",
+      "kickoffUtc": "2026-12-20T17:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Deportivo Alavés",
+      "away": "Elche CF",
       "competition": "Primera Division",
-      "kickoffUtc": "2026-12-19T20:00:00Z",
+      "kickoffUtc": "2026-12-20T17:30:00Z",
       "ukChannels": []
     },
     {
-      "home": "FC Arouca",
-      "away": "Casa Pia AC",
+      "home": "Getafe CF",
+      "away": "Levante UD",
+      "competition": "Primera Division",
+      "kickoffUtc": "2026-12-20T17:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "CF Estrela da Amadora",
+      "away": "CS Marítimo",
       "competition": "Primeira Liga",
-      "kickoffUtc": "2026-12-19T20:30:00Z",
+      "kickoffUtc": "2026-12-20T18:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "FC Schalke 04",
+      "away": "Borussia Mönchengladbach",
+      "competition": "Bundesliga",
+      "kickoffUtc": "2026-12-20T18:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "PSV",
+      "away": "PEC Zwolle",
+      "competition": "Eredivisie",
+      "kickoffUtc": "2026-12-20T19:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Atalanta BC",
+      "away": "SSC Napoli",
+      "competition": "Serie A",
+      "kickoffUtc": "2026-12-20T19:45:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "RC Deportivo La Coruña",
+      "away": "Real Madrid CF",
+      "competition": "Primera Division",
+      "kickoffUtc": "2026-12-20T20:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "CD Santa Clara",
+      "away": "Vitória SC",
+      "competition": "Primeira Liga",
+      "kickoffUtc": "2026-12-20T20:30:00Z",
       "ukChannels": []
     }
   ]
