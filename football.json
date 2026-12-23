@@ -1,18 +1,3 @@
 {
-  "fixtures": [
-    {
-      "home": "Sporting Clube de Braga",
-      "away": "Académico de Viseu FC",
-      "competition": "Primeira Liga",
-      "kickoffUtc": "2026-12-22T18:45:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Sporting Clube de Portugal",
-      "away": "GD Estoril Praia",
-      "competition": "Primeira Liga",
-      "kickoffUtc": "2026-12-22T20:45:00Z",
-      "ukChannels": []
-    }
-  ]
+  "fixtures": []
 }
