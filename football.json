@@ -1,3 +1,137 @@
 {
-  "fixtures": []
+  "fixtures": [
+    {
+      "home": "Bolton Wanderers FC",
+      "away": "Burnley FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-26T12:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Sheffield United FC",
+      "away": "Middlesbrough FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-26T12:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Leeds United FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-26T12:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Blackburn Rovers FC",
+      "away": "Birmingham City FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Cardiff City FC",
+      "away": "Millwall FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Charlton Athletic FC",
+      "away": "Southampton FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Lincoln City FC",
+      "away": "West Bromwich Albion FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Portsmouth FC",
+      "away": "Watford FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Preston North End FC",
+      "away": "Derby County FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Queens Park Rangers FC",
+      "away": "Bristol City FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Stoke City FC",
+      "away": "Wrexham AFC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "West Ham United FC",
+      "away": "Norwich City FC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Wolverhampton Wanderers FC",
+      "away": "Swansea City AFC",
+      "competition": "Championship",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Brentford FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "AFC Bournemouth",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-26T17:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2026-12-26T20:00:00Z",
+      "ukChannels": []
+    }
+  ]
 }
