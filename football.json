@@ -1,31 +1,24 @@
 {
   "fixtures": [
     {
-      "home": "Coventry City FC",
-      "away": "Chelsea FC",
-      "competition": "Premier League",
-      "kickoffUtc": "2026-12-27T14:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "CD Santa Clara",
-      "away": "CF Estrela da Amadora",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
       "competition": "Primeira Liga",
-      "kickoffUtc": "2026-12-27T15:30:00Z",
+      "kickoffUtc": "2026-12-28T18:00:00Z",
       "ukChannels": []
     },
     {
-      "home": "Manchester United FC",
-      "away": "Nottingham Forest FC",
-      "competition": "Premier League",
-      "kickoffUtc": "2026-12-27T16:30:00Z",
+      "home": "Gil Vicente FC",
+      "away": "FC Arouca",
+      "competition": "Primeira Liga",
+      "kickoffUtc": "2026-12-28T18:45:00Z",
       "ukChannels": []
     },
     {
-      "home": "Crystal Palace FC",
-      "away": "Arsenal FC",
-      "competition": "Premier League",
-      "kickoffUtc": "2026-12-27T19:00:00Z",
+      "home": "FC Porto",
+      "away": "CD Nacional",
+      "competition": "Primeira Liga",
+      "kickoffUtc": "2026-12-28T20:45:00Z",
       "ukChannels": []
     }
   ]
