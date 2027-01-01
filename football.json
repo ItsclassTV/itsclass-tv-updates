@@ -1,3 +1,95 @@
 {
-  "fixtures": []
+  "fixtures": [
+    {
+      "home": "Millwall FC",
+      "away": "Wolverhampton Wanderers FC",
+      "competition": "Championship",
+      "kickoffUtc": "2027-01-01T12:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Birmingham City FC",
+      "away": "Portsmouth FC",
+      "competition": "Championship",
+      "kickoffUtc": "2027-01-01T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Bristol City FC",
+      "away": "West Ham United FC",
+      "competition": "Championship",
+      "kickoffUtc": "2027-01-01T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Derby County FC",
+      "away": "Blackburn Rovers FC",
+      "competition": "Championship",
+      "kickoffUtc": "2027-01-01T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
+      "competition": "Championship",
+      "kickoffUtc": "2027-01-01T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Norwich City FC",
+      "away": "Lincoln City FC",
+      "competition": "Championship",
+      "kickoffUtc": "2027-01-01T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Southampton FC",
+      "away": "Cardiff City FC",
+      "competition": "Championship",
+      "kickoffUtc": "2027-01-01T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Swansea City AFC",
+      "away": "Charlton Athletic FC",
+      "competition": "Championship",
+      "kickoffUtc": "2027-01-01T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Watford FC",
+      "away": "Queens Park Rangers FC",
+      "competition": "Championship",
+      "kickoffUtc": "2027-01-01T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "West Bromwich Albion FC",
+      "away": "Stoke City FC",
+      "competition": "Championship",
+      "kickoffUtc": "2027-01-01T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Wrexham AFC",
+      "away": "Bolton Wanderers FC",
+      "competition": "Championship",
+      "kickoffUtc": "2027-01-01T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Burnley FC",
+      "away": "Sheffield United FC",
+      "competition": "Championship",
+      "kickoffUtc": "2027-01-01T17:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Everton FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2027-01-01T20:00:00Z",
+      "ukChannels": []
+    }
+  ]
 }
