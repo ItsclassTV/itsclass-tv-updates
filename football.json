@@ -1,94 +1,157 @@
 {
   "fixtures": [
     {
-      "home": "Millwall FC",
-      "away": "Wolverhampton Wanderers FC",
-      "competition": "Championship",
-      "kickoffUtc": "2027-01-01T12:30:00Z",
+      "home": "Cagliari Calcio",
+      "away": "Genoa CFC",
+      "competition": "Serie A",
+      "kickoffUtc": "2027-01-02T11:30:00Z",
       "ukChannels": []
     },
     {
-      "home": "Birmingham City FC",
-      "away": "Portsmouth FC",
-      "competition": "Championship",
-      "kickoffUtc": "2027-01-01T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Bristol City FC",
-      "away": "West Ham United FC",
-      "competition": "Championship",
-      "kickoffUtc": "2027-01-01T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Derby County FC",
-      "away": "Blackburn Rovers FC",
-      "competition": "Championship",
-      "kickoffUtc": "2027-01-01T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Middlesbrough FC",
-      "away": "Preston North End FC",
-      "competition": "Championship",
-      "kickoffUtc": "2027-01-01T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Norwich City FC",
-      "away": "Lincoln City FC",
-      "competition": "Championship",
-      "kickoffUtc": "2027-01-01T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Southampton FC",
-      "away": "Cardiff City FC",
-      "competition": "Championship",
-      "kickoffUtc": "2027-01-01T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Swansea City AFC",
-      "away": "Charlton Athletic FC",
-      "competition": "Championship",
-      "kickoffUtc": "2027-01-01T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Watford FC",
-      "away": "Queens Park Rangers FC",
-      "competition": "Championship",
-      "kickoffUtc": "2027-01-01T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "West Bromwich Albion FC",
-      "away": "Stoke City FC",
-      "competition": "Championship",
-      "kickoffUtc": "2027-01-01T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Wrexham AFC",
-      "away": "Bolton Wanderers FC",
-      "competition": "Championship",
-      "kickoffUtc": "2027-01-01T15:00:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Burnley FC",
-      "away": "Sheffield United FC",
-      "competition": "Championship",
-      "kickoffUtc": "2027-01-01T17:30:00Z",
-      "ukChannels": []
-    },
-    {
-      "home": "Leeds United FC",
-      "away": "Everton FC",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Manchester United FC",
       "competition": "Premier League",
-      "kickoffUtc": "2027-01-01T20:00:00Z",
+      "kickoffUtc": "2027-01-02T12:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Rayo Vallecano de Madrid",
+      "away": "Club Atlético de Madrid",
+      "competition": "Primera Division",
+      "kickoffUtc": "2027-01-02T13:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "ACF Fiorentina",
+      "away": "SS Lazio",
+      "competition": "Serie A",
+      "kickoffUtc": "2027-01-02T14:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Torino FC",
+      "away": "Venezia FC",
+      "competition": "Serie A",
+      "kickoffUtc": "2027-01-02T14:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Ipswich Town FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2027-01-02T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Crystal Palace FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2027-01-02T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Coventry City FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2027-01-02T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Fulham FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2027-01-02T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Hull City AFC",
+      "competition": "Premier League",
+      "kickoffUtc": "2027-01-02T15:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Levante UD",
+      "away": "Valencia CF",
+      "competition": "Primera Division",
+      "kickoffUtc": "2027-01-02T15:15:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Stade Brestois 29",
+      "away": "Olympique de Marseille",
+      "competition": "Ligue 1",
+      "kickoffUtc": "2027-01-02T16:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "AS Roma",
+      "away": "Frosinone Calcio",
+      "competition": "Serie A",
+      "kickoffUtc": "2027-01-02T17:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa FC",
+      "competition": "Premier League",
+      "kickoffUtc": "2027-01-02T17:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Real Sociedad de Fútbol",
+      "away": "CA Osasuna",
+      "competition": "Primera Division",
+      "kickoffUtc": "2027-01-02T17:30:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "AC Monza",
+      "away": "AC Milan",
+      "competition": "Serie A",
+      "kickoffUtc": "2027-01-02T19:45:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "AS Monaco FC",
+      "away": "OGC Nice",
+      "competition": "Ligue 1",
+      "kickoffUtc": "2027-01-02T20:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "ES Troyes AC",
+      "away": "Stade Rennais FC 1901",
+      "competition": "Ligue 1",
+      "kickoffUtc": "2027-01-02T20:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "FC Lorient",
+      "away": "AJ Auxerre",
+      "competition": "Ligue 1",
+      "kickoffUtc": "2027-01-02T20:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Toulouse FC",
+      "away": "Angers SCO",
+      "competition": "Ligue 1",
+      "kickoffUtc": "2027-01-02T20:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "RCD Espanyol de Barcelona",
+      "away": "FC Barcelona",
+      "competition": "Primera Division",
+      "kickoffUtc": "2027-01-02T20:00:00Z",
+      "ukChannels": []
+    },
+    {
+      "home": "Sporting Clube de Portugal",
+      "away": "CD Santa Clara",
+      "competition": "Primeira Liga",
+      "kickoffUtc": "2027-01-02T20:30:00Z",
       "ukChannels": []
     }
   ]
